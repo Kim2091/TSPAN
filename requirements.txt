@@ -7,6 +7,6 @@ matplotlib
 numpy
 opencv-python
 onnx
-onnxruntime-gpu
+onnxruntime
 onnxconverter-common
 PyQt6
